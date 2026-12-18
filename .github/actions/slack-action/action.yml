@@ -3,6 +3,6 @@ description: Notifies developer when code review is complete on PR
 runs:
   using: composite
   steps:
-    - run: yarn workspace github-label-slack notify
+    - run: bun run --cwd .github/actions/slack-action notify
       shell: bash
       name: Run the script
